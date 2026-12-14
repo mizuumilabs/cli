@@ -4,13 +4,13 @@
 
 ## Install on Apple Silicon
 
-Run this from a native arm64 terminal on a Mac with an Apple M-series chip.
+Install `mi 0.1.2` from a native arm64 terminal on a Mac with an Apple M-series chip. This release supports the version 2 workflow files below.
 
 ```sh
-curl -fsSL https://github.com/mizuumilabs/cli/releases/latest/download/install.sh | sh
+curl -fsSL https://github.com/mizuumilabs/cli/releases/download/v0.1.2/install.sh | sh
 ```
 
-If your shell needs a PATH update, the installer prints the command to run and the startup file to save it in. Run `mi --version` to verify the install. The installer verifies the archive's SHA-256 checksum and installs into `~/.local/bin`. To install manually, download the archive and checksum from the [releases page](https://github.com/mizuumilabs/cli/releases).
+If your shell needs a PATH update, the installer prints the command to run and the startup file to save it in. Run `mi --version` and confirm it prints `mi 0.1.2`. The installer verifies the archive's SHA-256 checksum and installs into `~/.local/bin`. To install manually, download the archive and checksum from the [v0.1.2 release](https://github.com/mizuumilabs/cli/releases/tag/v0.1.2).
 
 Run `mi --help` to see the available commands.
 
